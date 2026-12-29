@@ -1,0 +1,7 @@
+iso/
+original/
+game/
+port/build/
+dist/
+scratch/
+__pycache__/
